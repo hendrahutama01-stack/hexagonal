@@ -1,0 +1,23 @@
+# Core runtime
+fastapi
+uvicorn[standard]
+
+# Browser automation
+playwright
+
+# Parsing and PDFs
+beautifulsoup4
+PyMuPDF
+
+# Agent / LLM tooling
+langchain
+
+# Vector DB client
+qdrant-client
+
+# Utilities
+python-dotenv
+requests
+aiohttp
+pydantic
+pytest
